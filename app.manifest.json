@@ -1,0 +1,37 @@
+{
+  "events": {
+    "items": {
+      "user": [],
+      "tenant": []
+    }
+  },
+  "bot": {
+    "enable": false
+  },
+  "scopes": {
+    "user": [
+      "corehr:corehr:readonly",
+      "attendance:rule:readonly",
+      "corehr:common_data.basic_data:read",
+      "corehr:work_calendar:read",
+      "corehr:employee:read",
+      "attendance:task:readonly",
+      "contact:user.employee_id:readonly"
+    ],
+    "tenant": [
+      "corehr:corehr:readonly",
+      "corehr:leave:read",
+      "corehr:corehr",
+      "corehr:leave_granting_record:write",
+      "attendance:rule",
+      "attendance:rule:readonly",
+      "corehr:common_data.preset_data:read",
+      "attendance:task",
+      "corehr:common_data.basic_data:read",
+      "corehr:work_calendar:read",
+      "corehr:employee:read",
+      "attendance:task:readonly",
+      "contact:user.employee_id:readonly"
+    ]
+  }
+}
